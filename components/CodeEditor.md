@@ -61,6 +61,7 @@ const { valid, error } = ref.current?.validate() ?? { valid: true, error: '' };
 |hideToolbar|boolean|No|-|-|
 |compactToolbar|boolean|No|-|-|
 |jsDiagnostics|'curated' \| 'all' \| 'off'|No|-|-|
+|markers|[CodeEditorMarker[]](../types/CodeEditorMarker.md)|No|-|[{ start: 0, end: 5, severity: 'warning', message: 'Check this' }]|
 
 ## Ref Handlers
 
@@ -74,6 +75,7 @@ Available methods through ref:
 |insertAtCursor|(text: string) => void|Insert `text` at the cursor, replacing any active selection. |
 |toggleLinePrefix|(prefix: string) => void|Toggle a line prefix across every line the selection touches (or the cursor line). If ALL touched lines already start with `prefix` (after leading whitespace) the prefix is removed; otherwise it is added to the lines lacking it. Handles `# `, `- `, `> ` style prefixes. Special case: when `prefix` is `'1. '` any existing `^\s*\d+\. ` counts as "has prefix" (numbered lists), so toggling off removes whatever number is present. |
 |getSelectionText|() => string|Returns the currently selected text (empty string when nothing is selected). |
+|revealRange|(start: number, end: number) => void|Select the text between two character offsets of `value`, scroll it into the middle and focus the editor. |
 
 ## Related Types
 
@@ -81,5 +83,6 @@ Available methods through ref:
 - [InputSizeProps](../types/InputSizeProps.md)
 - [InputStateProps](../types/InputStateProps.md)
 - [CodeEditorLanguage](../types/CodeEditorLanguage.md)
+- [CodeEditorMarker](../types/CodeEditorMarker.md)
 - [CodeEditorHandlers](../types/CodeEditorHandlers.md)
 

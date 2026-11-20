@@ -31,6 +31,8 @@ export interface CodeEditorHandlers {
     toggleLinePrefix: (prefix: string) => void;
     /** Returns the currently selected text (empty string when nothing is selected). */
     getSelectionText: () => string;
+    /** Select the text between two character offsets of `value`, scroll it into the middle and focus the editor. */
+    revealRange: (start: number, end: number) => void;
 }
 ```
 

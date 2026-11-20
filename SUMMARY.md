@@ -381,6 +381,7 @@
       - [ChipVariant](types/ChipVariant.md)
       - [CodeEditorHandlers](types/CodeEditorHandlers.md)
       - [CodeEditorLanguage](types/CodeEditorLanguage.md)
+      - [CodeEditorMarker](types/CodeEditorMarker.md)
       - [CodeEditorProps](types/CodeEditorProps.md)
       - [CollapseProps](types/CollapseProps.md)
       - [ColorGroup](types/ColorGroup.md)
@@ -1074,3 +1075,4 @@
   - [Lists: Infinite Scroll, Header and Paging Options](qa/v5.2.0/list-components.md)
   - [Header Items: Buttons Before the Bell](qa/v5.2.0/header-items.md)
   - [Custom Detail Tabs](qa/v5.2.0/custom-detail-tabs.md)
+  - [Second Test Build: User Dashboard, Email Template Issues, Media Picker](qa/v5.2.0/second-test-build.md)

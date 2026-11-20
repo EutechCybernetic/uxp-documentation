@@ -54,6 +54,12 @@ export interface CodeEditorProps extends InputSizeProps, InputStateProps {
      * - 'off': syntax and semantic validation disabled.
      */
     jsDiagnostics?: 'curated' | 'all' | 'off';
+    /**
+     * Problems to mark in the code, as squiggles with hover messages.
+     * Independent of `jsDiagnostics`.
+     * @example [{ start: 0, end: 5, severity: 'warning', message: 'Check this' }]
+     */
+    markers?: CodeEditorMarker[];
 }
 ```
 
@@ -68,4 +74,5 @@ import { CodeEditorProps } from 'uxp/components';
 - [InputSizeProps](../types/InputSizeProps.md)
 - [InputStateProps](../types/InputStateProps.md)
 - [CodeEditorLanguage](../types/CodeEditorLanguage.md)
+- [CodeEditorMarker](../types/CodeEditorMarker.md)
 

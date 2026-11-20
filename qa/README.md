@@ -8,4 +8,4 @@ Testing guidelines for the v5 framework and base applications, written for the Q
 - [v5.1.0](v5.1.0/README.md): new features: page view analytics, the media library and the widget designer. Also bug fixes for time zones and dates, the Email and SMS Queue, My Inbox and profile pictures, and fixes in the Lucy model designer.
 - [v5.1.1](v5.1.1/README.md): dashboard export and import, the Lucy Import page, and export, import and a layout banner for embedded dashboards.
 - [v5.1.2](v5.1.2/README.md): the report generate form, with one input per parameter type, and the parameter editor's Required fix.
-- [v5.2.0](v5.2.0/README.md): phones and tablets across the v5 apps, the media library with folders, tags and sharing, app lists with info cards and row actions, and lists that load more rows on scroll.
+- [v5.2.0](v5.2.0/README.md): phones and tablets across the v5 apps, the media library with folders, tags and sharing, app lists with info cards and row actions, lists that load more rows on scroll, and the second test build (User dashboard, email template issues, media picker fix).
