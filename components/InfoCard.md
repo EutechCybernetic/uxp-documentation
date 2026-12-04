@@ -78,6 +78,7 @@ tsx
 |subtitleStyle|[InfoCardFieldStyle](../types/InfoCardFieldStyle.md)|No|-|-|
 |badges|React.ReactNode|No|-|-|
 |actions|React.ReactNode|No|-|-|
+|bordered|boolean|No|-|-|
 |className|string|No|-|-|
 |style|React.CSSProperties|No|-|-|
 

@@ -31,6 +31,7 @@ const Dashboard: React.FunctionComponent<DashboardProps>
 |padding|[number, number]|No|-|-|
 |isEditing|boolean|Yes|-|false|
 |allowRearrange|boolean|No|-|-|
+|canConfigureWidgets|boolean|No|-|-|
 |breakpoints|Record<string, BreakPoint>|No|-|-|
 |onChangeBreakPoint|(cols: number) => void|No|-|-|
 |showSpacerWidget|boolean|No|-|-|

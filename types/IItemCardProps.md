@@ -61,7 +61,13 @@ export interface IItemCardProps {
     /**
      * Shape of the profile image: circle (default) or square
      */
-    shape?: Shape
+    shape?: Shape,
+
+    /**
+     * Draws a thin border (theme border colour) around the picture, so light logos keep an edge.
+     * Defaults to false.
+     */
+    bordered?: boolean;
 }
 ```
 

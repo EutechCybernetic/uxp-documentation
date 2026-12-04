@@ -25,7 +25,8 @@ v5 screens now work on phones and tablets. On a phone the app has its own shell,
   - Forms use one column with the buttons at the bottom.
   - Tabs show as a bottom slider. Wizards show a step line.
   - Modals and slide-in forms open full screen.
-  - Alerts, toasts and dropdowns open as bottom sheets.
+  - Dropdowns open as bottom sheets.
+  - Alerts show as a card in the middle of the screen. Toasts show at the top.
 - **Dashboards:**
   - A dashboard with no phone layout stacks its widgets. Small tiles go two per row, the rest full width.
   - A dashboard with a phone layout uses that layout.

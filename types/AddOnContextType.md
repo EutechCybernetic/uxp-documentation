@@ -9,52 +9,57 @@ Context type for the AddOnContext, providing add-on data and utility functions.
 ```tsx
 interface AddOnContextType {
     /**
-     * Base URL for add-on assets stored in S3.
+     * Base URL for add-on assets on the old marketplace (S3). Empty with the Marketplace app: its package images come with the widgets.
      */
     AddOnS3BaseUrl: string;
 
     /**
-     * Array of available add-ons.
+     * Add-ons in the marketplace: one per widget module, with its package.
      */
     addOns: IAddOn[];
 
     /**
-     * Array of installed add-ons.
+     * Add-ons installed on this account (by the Marketplace app, or by the old add-on install without it).
      */
     installedAddOns: IInstalledAddOn[];
 
     /**
-     * Checks if a module ID corresponds to an add-on.
+     * True when the Marketplace app is on this account. Without it, add-ons come from the old marketplace.
+     */
+    marketplaceAvailable: boolean;
+
+    /**
+     * Checks if a module belongs to a marketplace package.
      */
     isAddOn: (moduleId: string) => boolean;
 
     /**
-     * Retrieves details for an add-on by its module ID, or null if not found.
+     * The add-on (marketplace package) of a module, or null.
      */
     getAddOnDetails: (moduleId: string) => IAddOn | null;
 
     /**
-     * Checks if an add-on is installed and configured.
+     * Installed: the module is on this account. Configured: its package has no setup screen, or it was set up.
      */
     isAddOnInstalledAndConfigured: (moduleId: string) => { installed: boolean; configured: boolean };
 
     /**
-     * Gets the thumbnail image path for an add-on by its module ID, or null if not found.
+     * The package image of a module's add-on, or null.
      */
     getThunmbNailImagePath: (moduleId: string) => string | null;
 
     /**
-     * Checks if configuration is required for an add-on.
+     * True when the module's installed package has a setup screen.
      */
     isConfigurationRequired: (moduleId: string) => boolean;
 
     /**
-     * Refreshes the list of installed add-ons.
+     * Reads the installed add-ons again (after an install or set-up).
      */
     refreshInstalledAddOns: () => Promise<void>;
 
     /**
-     * Gets the name of an add-on from a widget or module ID, or null if not found.
+     * The add-on (package) name of a widget or module, or null.
      */
     getAddOnName: (widget?: IWidget | ComponentInstance | null, moduleId?: string) => string | null;
 }

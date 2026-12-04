@@ -10,6 +10,8 @@ uxp marks phones on the page. A phone here means:
 - a tablet held upright (up to 1279px wide)
 - a phone held sideways (under 480px high)
 
+A phone whose browser asks for the desktop site gets the desktop layout.
+
 **In SCSS**, put phone rules under the page flag:
 
 ```scss
@@ -149,7 +151,7 @@ Use this only when the page really can't work. Make the page responsive where yo
 1. Open Chrome device mode at 390 × 844.
 2. Nothing scrolls sideways.
 3. Every action can be reached by tapping.
-4. Turn the phone sideways. The layout still works.
+4. Turn the phone sideways. A note asks to turn it upright, and the page still works.
 5. At 1440 wide, the page looks as before.
 
 ## Back on phones

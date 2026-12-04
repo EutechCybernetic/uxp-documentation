@@ -1,8 +1,9 @@
 # AddOnProvider
 
 
-A provider component that manages add-on data and provides utility functions via context.
-
+Provider component that loads add-on data and provides it to its children.
+With the Marketplace app: add-ons come from the Marketplace app.
+Without it: add-ons come from the old marketplace, as before the Marketplace app.
 
 
 ## Installation
@@ -15,23 +16,6 @@ import { AddOnProvider } from 'uxp/components';
 
 ```tsx
 const AddOnProvider: React.FunctionComponent<AddOnProviderProps>
-```
-
-## Examples
-
-```tsx
-<AddOnProvider>
-  <MyComponent />
-</AddOnProvider>
-```
-
-```tsx
-<AddOnProvider>
-  <div>
-    <MyComponent />
-    <AnotherComponent />
-  </div>
-</AddOnProvider>
 ```
 
 ## Properties

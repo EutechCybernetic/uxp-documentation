@@ -80,6 +80,10 @@ an aws-vault profile to authenticate with, `--output` skips the interactive prom
 
 Downloads a Google Font for offline use, prompting for weights, subsets and the output directory.
 
+### `marketplace <command>`
+
+Publishes packages to the iviva marketplace: `login`, `keys`, `init`, `pack`, `validate`, `publish`, `status`. See [Marketplace CLI](../v5/marketplace/cli.md).
+
 ### `lint`
 
 Passes everything after it straight through to `@iviva/uxp-lint`, so `npx lucy-xp lint rules` behaves the
@@ -90,3 +94,4 @@ same as running the linter directly. See [Tooling](./tooling.md).
 - [Getting started](./getting-started.md): `init` and the project it produces
 - [Publishing](./publishing.md): `upload` in context, and the alternative through the UXP app
 - [Tooling](./tooling.md): the linter this CLI can run for you
+- [Marketplace CLI](../v5/marketplace/cli.md): publishing packages to the marketplace

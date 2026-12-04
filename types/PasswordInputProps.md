@@ -67,6 +67,12 @@ export interface PasswordInputProps extends InputSizeProps, InputStateProps {
      * Custom content to render on the right side of the input (e.g., icons, buttons)
      */
     suffix?: React.ReactNode;
+
+    /**
+     * Extra attributes for the native input. Defaults to `autoComplete: 'new-password'`,
+     * so the browser does not fill a saved login. A login form passes `'current-password'`.
+     */
+    inputAttr?: { [key: string]: string | boolean };
 }
 ```
 

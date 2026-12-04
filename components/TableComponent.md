@@ -110,4 +110,5 @@ tsx
 - [ForwardedObjectSearchProps](../types/ForwardedObjectSearchProps.md)
 - [CustomValidateResponse](../types/CustomValidateResponse.md)
 - [FilterCustomRender](../types/FilterCustomRender.md)
+- [InlineFilterSpec](../types/InlineFilterSpec.md)
 

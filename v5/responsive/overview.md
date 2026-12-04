@@ -11,7 +11,9 @@ On phones, the standard components already:
 - move tabs and form buttons to the bottom of the screen
 - show configuration pages as a list of sections
 - arrange dashboard widgets in a column, unless the dashboard has its own phone layout
-- open filters, dropdowns and alerts as bottom sheets
+- open filters and dropdowns as bottom sheets
+- show alerts as a card in the middle of the screen, and toasts at the top
+- ask to turn the phone upright when it is held sideways. Phones are made for portrait. Landscape is best effort.
 
 The standard components are `ObjectSearchComponent`, `SimpleConfigurationTable`, `ConfigurationView`, `TabComponent`, `SlideInForm`, `DynamicForm` and `Modal`.
 

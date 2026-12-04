@@ -299,6 +299,7 @@ import { ObjectSearchComponentProps } from 'uxp/components';
 - [ForwardedObjectSearchProps](../types/ForwardedObjectSearchProps.md)
 - [CustomValidateResponse](../types/CustomValidateResponse.md)
 - [FilterCustomRender](../types/FilterCustomRender.md)
+- [InlineFilterSpec](../types/InlineFilterSpec.md)
 - [ViewsConfig](../types/ViewsConfig.md)
 - [OSCColumn](../types/OSCColumn.md)
 - [Column](../types/Column.md)

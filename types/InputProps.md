@@ -51,6 +51,10 @@ interface InputProps extends InputSizeProps, InputStateProps {
      */
     suffix?: InputPrefixSuffix,
 
+    /**
+     * Extra attributes for the native input. A password input defaults to
+     * `autoComplete: 'new-password'`; a login form passes `'current-password'`.
+     */
     inputAttr?: { [key: string]: string | boolean },
     placeholder?: string,
     inline?: boolean,

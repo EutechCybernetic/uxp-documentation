@@ -28,6 +28,11 @@ export interface ComponentRendererProps {
     configNeededMessage?: string | React.ReactNode;
     additionalProps?: any;
     notFoundMessage?: string | React.ReactNode;
+    /**
+     * Called when the component cannot be found (after loading its bundle). Lets a caller hide the
+     * slot instead of showing the "unable to find the view" state, e.g. a header item whose package was removed.
+     */
+    onNotFound?: () => void;
     /** Rendered while the component resolves; defaults to a spinner. */
     loader?: React.ReactNode;
     isPreview?: boolean;

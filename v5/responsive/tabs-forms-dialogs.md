@@ -7,7 +7,8 @@
 - **Dynamic forms:** `DynamicForm` uses one column. With `renderOptions.renderStyle` set to `tabs`, its buttons join the tab slider.
 - **Dialogs:** every `Modal` fills the screen on phones.
 - **Wizards:** the step indicator becomes a short step line.
-- **Dropdowns and alerts** open as bottom sheets.
+- **Dropdowns** open as bottom sheets.
+- **Alerts** show as a card in the middle of the screen. **Toasts** show at the top.
 
 You don't need to change anything for this.
 

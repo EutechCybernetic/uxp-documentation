@@ -1,8 +1,7 @@
 # useAddOns
 
 
-A custom React hook that retrieves the AddOnContext, throwing an error if used outside an AddOnProvider.
-
+Hook to access the AddOnContext.
 
 
 ## Installation
@@ -15,38 +14,6 @@ import { useAddOns } from 'uxp/components';
 
 ```tsx
 function useAddOns(): AddOnContextType
-```
-
-## Examples
-
-```tsx
-const MyComponent = () => {
-  const { addOns, isAddOn } = useAddOns();
-  return (
-    <div>
-      {addOns.map(addOn => (
-        <p key={addOn.id}>{addOn.title}: {isAddOn(addOn.id) ? 'Add-On' : 'Not an Add-On'}</p>
-      ))}
-    </div>
-  );
-};
-```
-
-```tsx
-const MyComponent = () => {
-  const { getAddOnDetails, getThunmbNailImagePath } = useAddOns();
-  const addOn = getAddOnDetails('module-1');
-  return (
-    <div>
-      {addOn && (
-        <div>
-          <h2>{addOn.title}</h2>
-          <img src={getThunmbNailImagePath('module-1')} alt={addOn.title} />
-        </div>
-      )}
-    </div>
-  );
-};
 ```
 
 ## Related Types

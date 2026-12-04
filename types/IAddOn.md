@@ -67,6 +67,11 @@ export interface IAddOn {
      * Optional configuration UI settings for the add-on.
      */
     configUI?: { default?: string };
+
+    /**
+     * The marketplace package the add-on's widgets come from (installed with the Marketplace app).
+     */
+    packageId?: string;
 }
 ```
 

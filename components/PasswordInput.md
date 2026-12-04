@@ -60,6 +60,7 @@ tsx
 |style|React.CSSProperties|No|-|-|
 |prefix|React.ReactNode|No|-|-|
 |suffix|React.ReactNode|No|-|-|
+|inputAttr|{ [key: string]: string \| boolean }|No|-|-|
 
 ## Related Types
 

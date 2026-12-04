@@ -108,5 +108,6 @@ import { SimpleTableBaseProps } from 'uxp/components';
 - [FilterCustomRender](../types/FilterCustomRender.md)
 - [Filters](../types/Filters.md)
 - [SimpleFilter](../types/SimpleFilter.md)
+- [InlineFilterSpec](../types/InlineFilterSpec.md)
 - [RowData](../types/RowData.md)
 

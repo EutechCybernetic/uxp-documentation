@@ -96,6 +96,12 @@ export interface InfoCardProps {
      */
     actions?: React.ReactNode;
 
+    /**
+     * Draws a thin border (theme border colour) around the picture, so light logos keep an edge.
+     * Defaults to false.
+     */
+    bordered?: boolean;
+
     /** Additional CSS class names */
     className?: string;
 

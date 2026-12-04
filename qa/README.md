@@ -9,3 +9,5 @@ Testing guidelines for the v5 framework and base applications, written for the Q
 - [v5.1.1](v5.1.1/README.md): dashboard export and import, the Lucy Import page, and export, import and a layout banner for embedded dashboards.
 - [v5.1.2](v5.1.2/README.md): the report generate form, with one input per parameter type, and the parameter editor's Required fix.
 - [v5.2.0](v5.2.0/README.md): phones and tablets across the v5 apps, the media library with folders, tags and sharing, app lists with info cards and row actions, lists that load more rows on scroll, and the second test build (User dashboard, email template issues, media picker fix).
+- [v5.2.1](v5.2.1/README.md): fixes on top of v5.2.0. Password fields no longer get the saved login filled in.
+- [v5.3.0](v5.3.0/README.md): the Marketplace app: browse, install, update, uninstall and build packages.

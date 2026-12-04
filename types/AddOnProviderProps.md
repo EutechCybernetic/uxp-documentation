@@ -9,7 +9,7 @@ Props for the AddOnProvider component.
 ```tsx
 interface AddOnProviderProps {
     /**
-     * Child components to render within the provider.
+     * Child components that will have access to the AddOnContext.
      */
     children: React.ReactNode;
 }

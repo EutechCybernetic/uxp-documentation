@@ -65,6 +65,12 @@ export interface DashboardProps {
     allowRearrange?: boolean;
 
     /**
+     * Let the user open a widget's settings outside edit mode (the "Configure" button on an
+     * unconfigured widget). Saves go through onSave, the same as edit mode.
+     */
+    canConfigureWidgets?: boolean;
+
+    /**
      * Responsive breakpoints and columns count configuration
      */
     breakpoints?: Record<string, BreakPoint>;

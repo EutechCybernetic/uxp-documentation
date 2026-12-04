@@ -84,6 +84,7 @@ const ItemCard: React.FunctionComponent<IItemCardProps>
 |subTitle|string|No|-|"Level 1 · Plant room"|
 |size|[Size](../types/Size.md)|No|-|-|
 |shape|[Shape](../types/Shape.md)|No|-|-|
+|bordered|boolean|No|-|-|
 
 ## Related Types
 
