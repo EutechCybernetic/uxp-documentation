@@ -1,6 +1,6 @@
 # Marketplace CLI
 
-`lucy-xp marketplace` publishes packages to the iviva marketplace. It is made for CI/CD. Developers can also publish by hand from the marketplace admin site.
+`lucy-xp marketplace` publishes packages to the iviva marketplace. It is made for CI/CD. Developers can also publish by hand from the marketplace admin site. It needs lucy-xp 0.4.0 or later.
 
 ```bash
 npx lucy-xp marketplace            # all commands
@@ -26,7 +26,7 @@ The CLI signs in one of three ways, in this order:
 
 - Key commands need a login. A publish key cannot make or revoke keys.
 - Keys can also be made on the admin site, under **Publish keys**.
-- `LUCY_XP_MARKETPLACE_URL` points the CLI at another marketplace server, such as a test one.
+- The marketplace server is built into the CLI. It cannot be changed.
 
 ## Make a package from a project
 
@@ -85,7 +85,7 @@ It is the package manifest, with paths inside the project. `pack` copies the fil
 | Command | What it does |
 |---|---|
 | `validate <file.zip \| marketplace.json>` | Runs the marketplace checks on the server. Nothing is saved. Shows each error and warning. Exits with 1 on errors. |
-| `publish <file.zip \| marketplace.json>` | Uploads a new version. `--submit` sends it for review. `--notes <text>` adds a comment for the reviewer (needs a login). `--skip-existing` treats a version already there as done. |
+| `publish <file.zip \| marketplace.json>` | Uploads a new version. `--submit` sends it for review. `--notes <text>` adds a comment for the reviewer (needs a login). `--skip-existing` treats a version already there, or one with nothing changed, as done. `--allow-unchanged` (admins only) publishes even when nothing changed. |
 | `status <id> [--version v]` | Shows where the version is in review, with the reviewer's comments. |
 | `versions <id>` | Lists every version and its state. |
 

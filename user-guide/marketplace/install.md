@@ -27,8 +27,8 @@ Actions at the top: **Install**, or for an installed package **Reinstall**, **Co
    - **Needed first:** packages this one needs. Missing ones are installed first. A version that does not fit is flagged.
    - **This package:** each item and what will happen to it.
 3. Items that are already on this account show **On this account**. For each one, pick:
-   - **Keep mine:** your item stays as it is. This is the default.
-   - **Replace:** the package's item replaces yours.
+   - **Replace:** the package's item replaces yours. This is the default.
+   - **Keep mine:** your item stays as it is. A kept Lucy model that is inactive is turned on.
 4. Items that cannot be installed show the reason. For example, the account does not have the app the item needs.
 5. Click **Install**. Confirm, then type `install` and click **Install** again.
 6. Each step shows its progress live.

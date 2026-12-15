@@ -33,6 +33,8 @@ version control.
 
 ## Commands
 
+`npx lucy-xp --help` lists the commands in this order. `npx lucy-xp <command> --help` explains one, with its options.
+
 ### `init <project> [--env v5]`
 
 Creates a new project folder from a template, and downloads the matching `uxp.d.ts` into it.
@@ -43,6 +45,11 @@ npx lucy-xp init my-project --env v5
 
 `--env` defaults to the older pre-v5 template, so pass `--env v5` for anything new. See
 [Getting started](./getting-started.md).
+
+### `create-common-component [folder]`
+
+Scaffolds a shared component project from a template, in a new folder of that name. The generated README
+explains how to use it.
 
 ### `upload [dist.js] [bundle.json]`
 
@@ -55,20 +62,14 @@ npx lucy-xp upload dist/main.js bundle.json --lucy-url "https://myaccount.iviva.
 
 Uploading a bundle whose id already exists replaces it. See [Publishing](./publishing.md).
 
-### `upload-models [model-or-folder]`
+### `lint`
 
-Uploads Lucy model files to an account. Pass a single file, or a folder to upload everything in it.
-Defaults to `./models`.
+Passes everything after it straight through to `@iviva/uxp-lint`, so `npx lucy-xp lint rules` behaves the
+same as running the linter directly. See [Tooling](./tooling.md).
 
-### `download-models [model-or-folder] [--models <names>]`
+### `marketplace <command>`
 
-Downloads Lucy model files from an account into a folder, defaulting to `./models`. With `--models` you name
-the models to fetch as a comma-separated list, instead of refreshing the files already on disk.
-
-### `create-common-component [folder]`
-
-Scaffolds a shared component project from a template, in a new folder of that name. The generated README
-explains how to use it.
+Publishes packages to the iviva marketplace: `login`, `keys`, `init`, `pack`, `validate`, `publish`, `status`. See [Marketplace CLI](../v5/marketplace/cli.md).
 
 ### `offline-resources [--profile <profile>] [--output <dir>] [--delete]`
 
@@ -80,14 +81,15 @@ an aws-vault profile to authenticate with, `--output` skips the interactive prom
 
 Downloads a Google Font for offline use, prompting for weights, subsets and the output directory.
 
-### `marketplace <command>`
+### `download-models [model-or-folder] [--models <names>]`
 
-Publishes packages to the iviva marketplace: `login`, `keys`, `init`, `pack`, `validate`, `publish`, `status`. See [Marketplace CLI](../v5/marketplace/cli.md).
+Downloads Lucy model files from an account into a folder, defaulting to `./models`. With `--models` you name
+the models to fetch as a comma-separated list, instead of refreshing the files already on disk.
 
-### `lint`
+### `upload-models [model-or-folder]`
 
-Passes everything after it straight through to `@iviva/uxp-lint`, so `npx lucy-xp lint rules` behaves the
-same as running the linter directly. See [Tooling](./tooling.md).
+Uploads Lucy model files to an account. Pass a single file, or a folder to upload everything in it.
+Defaults to `./models`.
 
 ## Where to go next
 

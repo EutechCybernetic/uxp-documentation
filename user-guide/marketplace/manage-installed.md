@@ -11,7 +11,9 @@ The panel shows:
 - **Saved versions:** the versions installed on this account, with the date each was saved.
 - **History:** every install, update, set-up and uninstall, with who did it and when.
 
-**From** says where the package came from: **Marketplace**, **From a file** or **Old installer** (installed before the new marketplace).
+**From** says where the package came from: **Marketplace**, **From a file** or **Old installer**.
+
+- **Old installer:** add-ons installed before the new marketplace. They are copied in once, when the Marketplace app is installed on the account. Installing the app again adds no duplicates.
 
 ## Update and change version
 
@@ -38,7 +40,7 @@ Each one runs the same check and install as a new install.
 | **Keep** | The item stays. |
 
 3. Some items can only be kept:
-   - The item is in use. For example, a dashboard uses the package's widgets, or records link to a model. The reason says what uses it.
+   - The item is in use. For example, a dashboard uses the package's widgets (old add-on widgets included), or records link to a model. The reason says what uses it.
    - The item was changed on this account since install.
    - Another installed package also installed it.
    - The item was on the account before the package.
@@ -47,3 +49,5 @@ Each one runs the same check and install as a new install.
 6. The summary shows what was **Removed**, **Made inactive**, **Kept** and **Failed**.
 
 Data records are never deleted. Uninstalling a model never removes its records.
+
+Uninstalling an **Old installer** package also removes its old installer record, so it is not copied in again.

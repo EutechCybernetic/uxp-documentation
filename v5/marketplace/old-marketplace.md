@@ -35,6 +35,12 @@ Then:
 
 Accounts that installed an old package see it in **Installed** as **Old installer**. It is matched to the new package by its id, so it can be updated from the marketplace.
 
+## Accounts with old add-ons
+
+- **Without the Marketplace app:** add-ons work as before. The widget drawer lists the old marketplace's add-ons and widgets with their categories. Installing from a dashboard uses the old install screen and set-up. Installing an old add-on again turns its Lucy models back on.
+- **Installing the Marketplace app:** the account's old add-ons are copied into **Installed** once, as **Old installer**. Running the install again adds no duplicates.
+- **With the Marketplace app:** the widget drawer lists marketplace widgets only, plus the widgets already installed. Widgets of installed old add-ons keep working on dashboards.
+
 ## Step 2: new versions
 
 From now on, publish new versions to the new marketplace only.

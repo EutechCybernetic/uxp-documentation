@@ -53,4 +53,5 @@ A new core app, **Marketplace**, installs packages from the new marketplace. It 
 - **Phones.**
   - Home is a list of sections. Each section opens full screen.
   - Browse shows rows. Form buttons sit at the bottom.
+- **lucy-xp 0.4.0.** `lucy-xp marketplace` publishes packages from a terminal or CI. See [Marketplace CLI](../../v5/marketplace/cli.md). `lucy-xp --help` lists every command with one line each. `<command> --help` shows its usage and options.
 - **Not supported yet.** Report, DX and IBMS items. A package with one is blocked with "<type> items are not supported yet."
